@@ -1,0 +1,6 @@
+﻿model_id,name,type,version,framework,status
+M01,YOLOv5-cow-count,检测,v1.8,PyTorch,生产
+M02,Siamese-compare,图像对比,v0.9,PyTorch,测试
+M03,Qwen3-8B-KGQA,问答,Q4_K_M,Ollama,测试
+M04,Cow-health-anomaly,异常识别,v1.1,PyTorch,生产
+M05,Feed-intake-forecast,预测,v0.5,LightGBM,测试

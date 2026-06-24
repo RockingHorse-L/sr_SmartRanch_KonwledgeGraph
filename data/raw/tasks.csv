@@ -1,0 +1,11 @@
+﻿task_id,name,op_type,camera_id,model_id,server_id,schedule,status
+TASK001,CAM001牛只盘点,inventory,CAM001,M01,SRV01,每10分钟,暂停
+TASK002,CAM002牛只盘点,inventory,CAM002,M01,SRV01,每10分钟,暂停
+TASK003,CAM003牛只盘点,inventory,CAM003,M01,SRV01,每10分钟,暂停
+TASK004,CAM004牛只盘点,inventory,CAM004,M01,SRV01,每10分钟,运行中
+TASK005,CAM005牛只盘点,inventory,CAM005,M01,SRV01,每10分钟,暂停
+TASK006,CAM006牛只盘点,inventory,CAM006,M01,SRV01,每10分钟,暂停
+TASK007,CAM007牛只盘点,inventory,CAM007,M01,SRV01,每10分钟,运行中
+TASK008,CAM008牛只盘点,inventory,CAM008,M01,SRV01,每10分钟,运行中
+TASK009,CAM009牛只盘点,inventory,CAM009,M01,SRV01,每10分钟,运行中
+TASK010,CAM010牛只盘点,inventory,CAM010,M01,SRV01,每10分钟,运行中

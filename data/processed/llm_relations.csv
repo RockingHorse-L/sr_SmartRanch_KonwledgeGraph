@@ -1,0 +1,8 @@
+﻿source_id,relation,target_id,properties
+HE001,OCCURRED_ON,COW0033,"{""evidence"": ""巡检发现COW0033精神沉郁、采食下降，已移动到B03隔离观察，建议复测体温并跟踪HE001"", ""source_note_id"": ""NOTE001""}"
+FB002,FEEDS_BARN,B06犊牛舍,"{""evidence"": ""B06犊牛舍早班投喂FB002共180kg"", ""source_note_id"": ""NOTE003""}"
+COW0031,BELONG_TO,B06犊牛舍,"{""evidence"": ""B06犊牛舍早班投喂FB002共180kg，COW0031采食时间偏短"", ""source_note_id"": ""NOTE003""}"
+AL003,RECORDED_FOR,COW0031,"{""evidence"": ""需关注AL003"", ""source_note_id"": ""NOTE003""}"
+ALERT_001,RAISED_BY,SEN04,"{""evidence"": ""SEN04触发氨气偏高告警"", ""source_note_id"": ""NOTE004""}"
+ALERT_001,AFFECTS,B07,"{""evidence"": ""B07需要加强通风"", ""source_note_id"": ""NOTE004""}"
+ALERT_001,HANDLED_BY,MR002,"{""evidence"": ""维修单MR002处理中"", ""source_note_id"": ""NOTE004""}"

@@ -1,0 +1,3 @@
+﻿sensor_id,type,location,bin_id,status
+SEN01,激光测距仪,GB01-顶部,GB01,在线
+SEN02,CH340串口采集器,GB02-控制柜,GB02,调试

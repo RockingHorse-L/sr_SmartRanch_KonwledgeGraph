@@ -1,0 +1,4 @@
+﻿server_id,name,gpu,ip,status
+SRV01,Jetson-Orin-01,Jetson 8GB,192.168.1.151,运行中
+SRV02,RTX4090-Train,RTX4090 24GB,192.168.1.88,空闲
+SRV03,Edge-AI-02,Jetson 16GB,192.168.1.152,运行中

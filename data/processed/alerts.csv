@@ -1,0 +1,4 @@
+﻿alert_id,source_id,target_id,date,severity,alert_type,detail,status
+AL001,CAM012,TASK012,2026-06-20,高,摄像头离线,B07顶部摄像头离线导致盘点任务暂停,未恢复
+AL002,SEN04,B07,2026-06-20,中,氨气偏高,B07氨气浓度超过阈值，需要加强通风,处理中
+AL003,M04,COW0031,2026-06-21,中,采食异常,模型识别COW0031采食时长下降,观察中

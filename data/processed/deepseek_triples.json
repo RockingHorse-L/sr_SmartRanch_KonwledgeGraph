@@ -1,0 +1,226 @@
+[
+  {
+    "note_id": "NOTE001",
+    "extracted": {
+      "entities": [
+        {
+          "id": "COW0033",
+          "type": "Cow",
+          "name": "COW0033",
+          "properties": {
+            "evidence": "巡检发现COW0033精神沉郁、采食下降",
+            "source_note_id": "NOTE001"
+          }
+        },
+        {
+          "id": "B03",
+          "type": "Barn",
+          "name": "B03",
+          "properties": {
+            "evidence": "已移动到B03隔离观察",
+            "source_note_id": "NOTE001"
+          }
+        },
+        {
+          "id": "HE001",
+          "type": "HealthEvent",
+          "name": "HE001",
+          "properties": {
+            "evidence": "建议复测体温并跟踪HE001",
+            "source_note_id": "NOTE001"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "source_id": "HE001",
+          "relation": "OCCURRED_ON",
+          "target_id": "COW0033",
+          "properties": {
+            "evidence": "巡检发现COW0033精神沉郁、采食下降，已移动到B03隔离观察，建议复测体温并跟踪HE001",
+            "source_note_id": "NOTE001"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "note_id": "NOTE002",
+    "extracted": {
+      "entities": [
+        {
+          "id": "CAM012",
+          "type": "Camera",
+          "name": "CAM012",
+          "properties": {
+            "evidence": "CAM012离线",
+            "source_note_id": "NOTE002"
+          }
+        },
+        {
+          "id": "TASK012",
+          "type": "Task",
+          "name": "TASK012",
+          "properties": {
+            "evidence": "TASK012暂停",
+            "source_note_id": "NOTE002"
+          }
+        },
+        {
+          "id": "MR001",
+          "type": "MaintenanceRecord",
+          "name": "MR001",
+          "properties": {
+            "evidence": "已创建MR001维修记录",
+            "source_note_id": "NOTE002"
+          }
+        }
+      ],
+      "relations": []
+    }
+  },
+  {
+    "note_id": "NOTE003",
+    "extracted": {
+      "entities": [
+        {
+          "id": "B06犊牛舍",
+          "type": "Barn",
+          "name": "B06犊牛舍",
+          "properties": {
+            "evidence": "B06犊牛舍早班投喂FB002共180kg",
+            "source_note_id": "NOTE003"
+          }
+        },
+        {
+          "id": "FB002",
+          "type": "FeedBatch",
+          "name": "FB002",
+          "properties": {
+            "evidence": "B06犊牛舍早班投喂FB002共180kg",
+            "source_note_id": "NOTE003"
+          }
+        },
+        {
+          "id": "COW0031",
+          "type": "Cow",
+          "name": "COW0031",
+          "properties": {
+            "evidence": "COW0031采食时间偏短",
+            "source_note_id": "NOTE003"
+          }
+        },
+        {
+          "id": "AL003",
+          "type": "Alert",
+          "name": "AL003",
+          "properties": {
+            "evidence": "需关注AL003",
+            "source_note_id": "NOTE003"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "source_id": "FB002",
+          "relation": "FEEDS_BARN",
+          "target_id": "B06犊牛舍",
+          "properties": {
+            "evidence": "B06犊牛舍早班投喂FB002共180kg",
+            "source_note_id": "NOTE003"
+          }
+        },
+        {
+          "source_id": "COW0031",
+          "relation": "BELONG_TO",
+          "target_id": "B06犊牛舍",
+          "properties": {
+            "evidence": "B06犊牛舍早班投喂FB002共180kg，COW0031采食时间偏短",
+            "source_note_id": "NOTE003"
+          }
+        },
+        {
+          "source_id": "AL003",
+          "relation": "RECORDED_FOR",
+          "target_id": "COW0031",
+          "properties": {
+            "evidence": "需关注AL003",
+            "source_note_id": "NOTE003"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "note_id": "NOTE004",
+    "extracted": {
+      "entities": [
+        {
+          "id": "SEN04",
+          "type": "Sensor",
+          "name": "SEN04",
+          "properties": {
+            "evidence": "SEN04触发氨气偏高告警",
+            "source_note_id": "NOTE004"
+          }
+        },
+        {
+          "id": "ALERT_001",
+          "type": "Alert",
+          "name": "氨气偏高告警",
+          "properties": {
+            "evidence": "SEN04触发氨气偏高告警",
+            "source_note_id": "NOTE004"
+          }
+        },
+        {
+          "id": "B07",
+          "type": "Barn",
+          "name": "B07",
+          "properties": {
+            "evidence": "B07需要加强通风",
+            "source_note_id": "NOTE004"
+          }
+        },
+        {
+          "id": "MR002",
+          "type": "MaintenanceRecord",
+          "name": "MR002",
+          "properties": {
+            "evidence": "维修单MR002处理中",
+            "source_note_id": "NOTE004"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "source_id": "ALERT_001",
+          "relation": "RAISED_BY",
+          "target_id": "SEN04",
+          "properties": {
+            "evidence": "SEN04触发氨气偏高告警",
+            "source_note_id": "NOTE004"
+          }
+        },
+        {
+          "source_id": "ALERT_001",
+          "relation": "AFFECTS",
+          "target_id": "B07",
+          "properties": {
+            "evidence": "B07需要加强通风",
+            "source_note_id": "NOTE004"
+          }
+        },
+        {
+          "source_id": "ALERT_001",
+          "relation": "HANDLED_BY",
+          "target_id": "MR002",
+          "properties": {
+            "evidence": "维修单MR002处理中",
+            "source_note_id": "NOTE004"
+          }
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,4 @@
+﻿maintenance_id,equipment_id,date,issue,action,employee_id,status
+MR001,CAM012,2026-06-20,网络不通,更换交换机端口,E03,待验证
+MR002,SEN04,2026-06-21,氨气告警,校准探头并检查通风,E03,处理中
+MR003,SRV03,2026-06-22,推理延迟升高,清理缓存并重启服务,E06,已完成
