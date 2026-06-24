@@ -1,0 +1,2 @@
+# sr_SmartRanch_KonwledgeGraph
+基于neo4j的一个知识图谱，0到1构建，本项目包含虚拟数据
