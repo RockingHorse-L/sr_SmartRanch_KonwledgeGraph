@@ -1,7 +1,5 @@
 # 牧场 AI 知识图谱 0-1 建设流程
 
-这个目录已经整理成一个可复跑的知识图谱 demo。原始数据来自 `kg_demo_dataset.xlsx`，新增虚拟数据会生成到 `data/processed`，不覆盖原始 Excel。
-
 ## 1. 环境准备
 
 ```bash
